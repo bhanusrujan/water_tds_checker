@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Water TDS Checker</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <h1 class="main-heading">💧 Andhra Pradesh Water Quality Checker</h1>
+        <div class="box1">
+            <div class="box11">
+                <h3 class="hb11">Water Quality Guide</h3>
+                <div class="box111 excellent">✅ Excellent (≤50 ppm)</div>
+                <div class="box111 good">👍 Good (51–150 ppm)</div>
+                <div class="box111 moderate">⚠️ Moderate (151–300 ppm)</div>
+                <div class="box111 poor">❌ Poor (301–500 ppm)</div>
+                <div class="box111 very-poor">☠️ Very Poor (>500 ppm)</div>
+            </div>
+            <div class="box12">
+                <h3 class="hb12">Water TDS Checker</h3>
+                <label for="district">Select district in Andhra Pradesh :</label>
+                <select id="district" class="select">
+                    <option value="">Select</option>
+                    <option value="Anantapur">Anantapur</option>
+                    <option value="East Godavari">East Godavari</option>
+                    <option value="West Godavari">West Godavari</option>
+                    <option value="Guntur">Guntur</option>
+                    <option value="Kurnool">Kurnool</option>
+                    <option value="Krishna">Krishna</option>
+                    <option value="Kadapa">Kadapa</option>
+                    <option value="Prakasam">Prakasam</option>
+                    <option value="Nellore">Nellore</option>
+                    <option value="Visakhapatnam">Visakhapatnam</option>
+                    <option value="Srikakulam">Srikakulam</option>
+                    <option value="Tirupati">Tirupati</option>
+                </select>
+                <label>Enter TDS  value (ppm):</label>
+                <input type="number" id="tds" class="input" placeholder="e.g. 200">
+                <button onclick="CheckWaterQuality()" class="button">Submit</button>
+                <div class="result-container">
+                    <div id="quality" class="result"></div>
+                    <div id="purifier" class="result"></div>
+                    <div id="use" class="result"></div>
+                </div>
+                <script src="main.js"></script>
+            </div>
+        </div>
+    </body>
+</html>
